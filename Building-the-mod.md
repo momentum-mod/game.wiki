@@ -7,8 +7,6 @@ Get a Git client like https://www.sourcetreeapp.com/ and then clone https://gith
 Run creategameprojects.bat as administrator then momentum.sln
 >If you can't open the PS1 file navigate to the game dir using administrator cmd and run creategameprojects.bat from command prompt 
 
-Make sure you're on Release and not on Debug.
-
 Click build.
 
-Click debug.
+Click debug. (You can launch with no debugger attached by pressing CTRL+F5)
