@@ -1,0 +1,76 @@
+# Momentum Build Instructions
+
+## Important Note
+
+**You'll need Momentum activated on your Steam account in order to be able to test features! You may ask one of the developers for a key.**
+
+## Windows
+
+Download Momentum Mod on Steam (see the important note above).
+
+Download Visual Studio **2013**. You may download [here](http://go.microsoft.com/fwlink/?LinkId=517284) if you don't have it.
+
+**NOTE: The game REQUIRES VS 2013! You can install 2015, but you'll have to end up using the 2013 toolset anyways, so for all intents and purposes, it's best to just install 2013!**
+
+Get a Git client like [GitHub Desktop](https://desktop.github.com/) or [SourceTree](https://www.sourcetreeapp.com/) and then clone this repository.
+
+**For the latest code, make sure to checkout the `develop` branch!**
+
+Create an extra folder somewhere called MomentumDev, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder. So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
+
+Then delete the `momentum` folder inside of `MomentumDev`.
+
+Edit the `creategameprojects.ps1` file to point the `$path` variable to the full path to `MomentumDev`. This script will create a symlink of your `mp/game/momentum` folder into the `MomentumDev` folder automatically for you, which allows you to test changes immediately and run the debugger from Visual Studio.
+
+Run creategameprojects.bat as administrator.
+
+_**NOTE: If you can't run it as administrator, start cmd.exe as Administrator, then change directory to the git clone, and run it from cmd.exe.**_
+
+Open `momentum.sln`, go start the pot of coffee, come back a minute later, and click build, then go finish the pot of coffee and pour yourself some.
+
+Click debug. (You can launch with no debugger attached by pressing CTRL+F5)
+
+**Note: If you're a student, you can get [Resharper C++ from JetBrains](https://www.jetbrains.com/resharper-cpp/) and have a lot of development headaches remedied.**
+
+## Linux
+
+Download Momentum Mod on Steam (see the important note above).
+
+Clone this repository wherever you'd like.
+
+**For the latest code, make sure to `git checkout develop`!**
+
+Follow the [steps defined on the Valve Dev Wiki](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Source_SDK_2013_on_Linux) to get your environment set up.
+
+_Note: You'll probably get some error about `min` or `max` being not defined, in which case, follow [this fix](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Issues_with_.22min.22_or_.22max.22_from_Steam_Runtime_when_Compiling_on_Linux)._
+
+Create an extra folder somewhere called MomentumDev, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder. So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
+
+Now, delete the `momentum` folder inside `MomentumDev`.
+
+Symlink the `mp/game/momentum/` folder from your git clone over to this `MomentumDev` folder, so that the binaries you end up compiling automatically copy over.
+
+To compile the game, run the following commands in the `mp/src/` directory of your clone:
+```
+./creategameprojects  
+sudo make -f games.mak
+```
+
+Make sure Steam is open, and you should be able to run `./hl2.sh -game momentum` in the `MomentumDev` folder to launch the game.
+
+_Unfortunate note: Developing on Linux is going to be a chore, and is best reserved for Windows. If we ever convert the project to CMake, this unfortunate note will go away, but blame VPC for not generating any good Linux development files for the time being._
+
+# Mac OSX (Not Recommended)
+
+OSX is kind of terrible for developers who aren't making iOS apps.
+
+- Install MacOS 10.12 Sierra 
+- Install Xcode 8.3.3
+- Install command-line tools (lldb, llvm)
+- run ./creategameprojects
+
+Changes needed to be made manually for each project settings every time VPC is run (this is VPC's fault and I can't find any settings to change this in the vpc scripts): 
+- "BASE SDK" -> MacOS 10.12
+- "C++ version" -> libstdc++ (C++11)
+- "Target platform" -> MacOS 10.7
+- You may also have to delete `libcrypto.a` in the project, Xcode 8.3.3 adds this without asking for no reason at all. 
