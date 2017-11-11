@@ -4,7 +4,7 @@
 
 **You'll need Momentum activated on your Steam account in order to be able to test features! You may ask one of the developers for a key.**
 
-## Windows
+# Windows
 
 Download Momentum Mod on Steam (see the important note above).
 
@@ -32,7 +32,7 @@ Click debug. (You can launch with no debugger attached by pressing CTRL+F5)
 
 **Note: If you're a student, you can get [Resharper C++ from JetBrains](https://www.jetbrains.com/resharper-cpp/) and have a lot of development headaches remedied.**
 
-## Linux
+# Linux
 
 Download Momentum Mod on Steam (see the important note above).
 
@@ -60,7 +60,7 @@ Make sure Steam is open, and you should be able to run `./hl2.sh -game momentum`
 
 _Unfortunate note: Developing on Linux is going to be a chore, and is best reserved for Windows. If we ever convert the project to CMake, this unfortunate note will go away, but blame VPC for not generating any good Linux development files for the time being._
 
-# Mac OSX (Not Recommended)
+# Mac OSX
 
 OSX is kind of terrible for developers who aren't making iOS apps.
 
