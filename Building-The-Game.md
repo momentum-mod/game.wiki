@@ -64,13 +64,9 @@ _Unfortunate note: Developing on Linux is going to be a chore, and is best reser
 
 OSX is kind of terrible for developers who aren't making iOS apps.
 
-- Install MacOS 10.12 Sierra 
-- Install Xcode 8.3.3
+- Install MacOS 10.12 Sierra or 10.11 El Capitan. 
+- Install Xcode *7.0.0 or **older*** **<-THIS IS IMPORTANT. If you use a newer version the linker will complain about libcrypto being gone. We cannot link libcrypto because it *does not exist* (thx valve). For some reason though, Xcode pre-8.0 does not have this problem. You can use newer versions of xcode but you will either have to install OpenSSL and set up a cert key, or manually delete libcrypto from every project when you build.**
 - Install command-line tools (lldb, llvm)
 - run ./creategameprojects
-
-Changes needed to be made manually for each project settings every time VPC is run (this is VPC's fault and I can't find any settings to change this in the vpc scripts): 
-- "BASE SDK" -> MacOS 10.12
-- "C++ version" -> libstdc++ (C++11)
-- "Target platform" -> MacOS 10.7
-- You may also have to delete `libcrypto.a` in the project, Xcode 8.3.3 adds this without asking for no reason at all. 
+- Build "all"
+- Set up symbolic links as described in the Linux section
