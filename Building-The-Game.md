@@ -14,7 +14,14 @@ Download Visual Studio **2013**. You may download [here](http://go.microsoft.com
 
 Get a Git client like [GitHub Desktop](https://desktop.github.com/) or [SourceTree](https://www.sourcetreeapp.com/) and then clone this repository.
 
-**For the latest code, make sure to checkout the `develop` branch!**
+**For the latest code, make sure to `git checkout develop` for the develop branch!**
+
+Additionally, if you are using the command line you must initialize the submodules with:
+
+```
+git submodule init
+git submodule update
+```
 
 Create an extra folder somewhere called MomentumDev, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder. So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
 
