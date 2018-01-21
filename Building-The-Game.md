@@ -2,7 +2,7 @@
 
 ## Important Note
 
-**You'll need Momentum activated on your Steam account in order to be able to test features! You may ask one of the developers for a key.**
+### **You'll need Momentum activated on your Steam account in order to be able to test features! You may ask one of the developers for a key.**
 
 # Windows
 
@@ -15,13 +15,6 @@ Download Visual Studio **2013**. You may download [here](http://go.microsoft.com
 Get a Git client like [GitHub Desktop](https://desktop.github.com/) or [SourceTree](https://www.sourcetreeapp.com/) and then clone this repository.
 
 **For the latest code, make sure to `git checkout develop` for the develop branch!**
-
-Additionally, if you are using the command line you must initialize the submodules with:
-
-```
-git submodule init
-git submodule update
-```
 
 Create an extra folder somewhere called MomentumDev, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder. So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
 
@@ -72,7 +65,7 @@ _Unfortunate note: Developing on Linux is going to be a chore, and is best reser
 OSX is kind of terrible for developers who aren't making iOS apps.
 
 - Install MacOS 10.12 Sierra or 10.11 El Capitan. 
-- Install Xcode *7.0.0 or **older*** **<-THIS IS IMPORTANT. If you use a newer version the linker will complain about libcrypto being gone. We cannot link libcrypto because it *does not exist* (thx valve). For some reason though, Xcode pre-8.0 does not have this problem. You can use newer versions of xcode but you will either have to install OpenSSL and set up a cert key, or manually delete libcrypto from every project when you build.**
+- Install Xcode 8.3.3 or older (newer versions could work but they're untested)
 - Install command-line tools (lldb, llvm)
 - run ./creategameprojects
 - Build "all"
