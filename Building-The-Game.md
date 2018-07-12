@@ -44,6 +44,8 @@ Follow the [steps defined on the Valve Dev Wiki](https://developer.valvesoftware
 
 _Note: You'll probably get some error about `min` or `max` being not defined, in which case, follow [this fix](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Issues_with_.22min.22_or_.22max.22_from_Steam_Runtime_when_Compiling_on_Linux)._
 
+_Note note: If you get another error about "x86_64-unknown-linux-gnu-ar" not existing, try re-running the setup for the valve runtime and have it install all platforms; **both i386 and amd64**!_
+
 Create an extra folder somewhere called MomentumDev, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder. So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
 
 Now, delete the `momentum` folder inside `MomentumDev`.
