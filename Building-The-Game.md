@@ -17,9 +17,10 @@ Key requests are not available at this time.***
 
 Download Momentum Mod on Steam **(see the important note above).**
 
-Download Visual Studio **2013**. You may download [here](http://go.microsoft.com/fwlink/?LinkId=517284) if you don't have it.
+Download Visual Studio **2013**. You may download [***here***](http://go.microsoft.com/fwlink/?LinkId=517284) if you don't have it.
 
->***NOTE: The game REQUIRES VS 2013! You can install 2015, but you'll have to end up using the 2013 toolset anyways, so for all intents and purposes, it's best to just install 2013!***
+>***NOTE: The game REQUIRES VS 2013! You may use 2017, but you'll need 2013 installed for its toolset.***  
+>***If in doubt, just install 2013 from the above link.***
 
 Get a Git client like [***GitHub Desktop***](https://desktop.github.com/) or [***SourceTree***](https://www.sourcetreeapp.com/) and then clone this repository.
 
