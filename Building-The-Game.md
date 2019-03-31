@@ -2,51 +2,68 @@
 
 ## Important Note
 
-### **You'll need Momentum activated on your Steam account in order to be able to test features! You may ask one of the developers for a key.**
+>***You'll need Momentum activated on your Steam account in order to be able to test features!  
+~~You may ask one of the developers for a key.~~  
+Key requests are not available at this time.***
+
+---
+
+# Table of Contents
+[Windows](#windows)  
+[Linux](#linux)  
+[Mac](#mac-osx)  
+
+---
 
 # Windows
 
-Download Momentum Mod on Steam (see the important note above).
+Download Momentum Mod on Steam **(see the important note above).**
 
 Download Visual Studio **2013**. You may download [here](http://go.microsoft.com/fwlink/?LinkId=517284) if you don't have it.
 
-**NOTE: The game REQUIRES VS 2013! You can install 2015, but you'll have to end up using the 2013 toolset anyways, so for all intents and purposes, it's best to just install 2013!**
+>***NOTE: The game REQUIRES VS 2013! You can install 2015, but you'll have to end up using the 2013 toolset anyways, so for all intents and purposes, it's best to just install 2013!***
 
-Get a Git client like [GitHub Desktop](https://desktop.github.com/) or [SourceTree](https://www.sourcetreeapp.com/) and then clone this repository.
+Get a Git client like [***GitHub Desktop***](https://desktop.github.com/) or [***SourceTree***](https://www.sourcetreeapp.com/) and then clone this repository.
 
-**For the latest code, make sure to `git checkout develop` for the develop branch!**
+>***For the latest code, make sure to `git checkout develop` for the develop branch!***
 
-Create an extra folder somewhere called MomentumDev, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder. So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
+Create an extra folder somewhere called `MomentumDev`, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder.  
+So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
 
 Then delete the `momentum` folder inside of `MomentumDev`.
 
-Edit the `creategameprojects.ps1` file to point the `$path` variable to the full path to `MomentumDev`. This script will create a symlink of your `mp/game/momentum` folder into the `MomentumDev` folder automatically for you, which allows you to test changes immediately and run the debugger from Visual Studio.
+Edit the `creategameprojects.ps1` file to point the `$path` variable to the full path to `MomentumDev`.  
+This script will create a symlink of your `mp/game/momentum` folder into the `MomentumDev` folder automatically for you, which allows you to test changes immediately and run the debugger from Visual Studio.
 
-Run creategameprojects.bat as administrator.
+Run `creategameprojects.bat` **as administrator**.
 
-_**NOTE: If you can't run it as administrator, start cmd.exe as Administrator, then change directory to the git clone, and run it from cmd.exe.**_
+>_**NOTE: If you can't run it as administrator, start `cmd.exe` as Administrator, then change directory to the Git clone, and run it from cmd.exe.**_
 
 Open `momentum.sln`, go start the pot of coffee, come back a minute later, and click build, then go finish the pot of coffee and pour yourself some.
 
-Click debug. (You can launch with no debugger attached by pressing CTRL+F5)
+Click *Debug*. 
+>***You can launch with no debugger attached by pressing `CTRL+F5` instead, but if a crash occurs no useful information can be gathered.***
 
-**Note: If you're a student, you can get [Resharper C++ from JetBrains](https://www.jetbrains.com/resharper-cpp/) and have a lot of development headaches remedied.**
+>***NOTE: If you're a student, you can get [Resharper C++ from JetBrains](https://www.jetbrains.com/resharper-cpp/) and have a lot of development headaches remedied.***
+
+---
 
 # Linux
 
-Download Momentum Mod on Steam (see the important note above).
+Download Momentum Mod on Steam **(see the important note above).**
 
 Clone this repository wherever you'd like.
 
-**For the latest code, make sure to `git checkout develop`!**
+>***For the latest code, make sure to `git checkout develop`!***
 
-Follow the [steps defined on the Valve Dev Wiki](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Source_SDK_2013_on_Linux) to get your environment set up.
+Follow the [***steps defined on the Valve Dev Wiki***](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Source_SDK_2013_on_Linux) to get your environment set up.
 
-_Note: You'll probably get some error about `min` or `max` being not defined, in which case, follow [this fix](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Issues_with_.22min.22_or_.22max.22_from_Steam_Runtime_when_Compiling_on_Linux)._
+>***NOTE: You'll probably get some error about `min` or `max` being not defined, in which case, follow [this fix](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Issues_with_.22min.22_or_.22max.22_from_Steam_Runtime_when_Compiling_on_Linux).***
 
-_Note note: If you get another error about "x86_64-unknown-linux-gnu-ar" not existing, try re-running the setup for the valve runtime and have it install all platforms; **both i386 and amd64**!_
+>***NOTE NOTE: If you get another error about "x86_64-unknown-linux-gnu-ar" not existing, try re-running the setup for the valve runtime and have it install all platforms; **both `i386` and `amd64`**!***
 
-Create an extra folder somewhere called MomentumDev, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder. So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
+Create an extra folder somewhere called `MomentumDev`, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder.  
+So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
 
 Now, delete the `momentum` folder inside `MomentumDev`.
 
@@ -60,15 +77,18 @@ sudo make -f games.mak
 
 Make sure Steam is open, and you should be able to run `./hl2.sh -game momentum` in the `MomentumDev` folder to launch the game.
 
-_Unfortunate note: Developing on Linux is going to be a chore, and is best reserved for Windows. If we ever convert the project to CMake, this unfortunate note will go away, but blame VPC for not generating any good Linux development files for the time being._
+>***Unfortunate note: Developing on Linux is going to be a chore, and is best reserved for Windows.  
+If we ever convert the project to CMake, this unfortunate note will go away, but blame VPC for not generating any good Linux development files for the time being.***
+
+---
 
 # Mac OSX
 
 OSX is kind of terrible for developers who aren't making iOS apps.
 
-- Install MacOS 10.12 Sierra or 10.11 El Capitan. 
-- Install Xcode 8.3.3 or older (newer versions could work but they're untested)
-- Install command-line tools (lldb, llvm)
-- run ./creategameprojects
-- Build "all"
-- Set up symbolic links as described in the Linux section
+Install MacOS `10.12` Sierra or `10.11` El Capitan.  
+Install Xcode `8.3.3` or older (newer versions could work but they're untested).  
+Install command-line tools (`lldb`, `llvm`).  
+Run `./creategameprojects`  
+Build "all".  
+Set up symbolic links as described in the Linux section.  
