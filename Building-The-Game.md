@@ -1,6 +1,4 @@
-# Momentum Build Instructions
-
-## Important Note
+## Important Note:
 
 >***You'll need Momentum activated on your Steam account in order to be able to test features!  
 ~~You may ask one of the developers for a key.~~  
@@ -35,13 +33,24 @@ Then delete the `momentum` folder inside of `MomentumDev`.
 Edit the `creategameprojects.ps1` file to point the `$path` variable to the full path to `MomentumDev`.  
 This script will create a symlink of your `mp/game/momentum` folder into the `MomentumDev` folder automatically for you, which allows you to test changes immediately and run the debugger from Visual Studio.
 
+![Editing the PS1 File](https://i.imgur.com/5eKN1Sg.png)
+
 Run `creategameprojects.bat` **as administrator**.
+
+![CMD running the BAT file](https://i.imgur.com/NyNZ1FZ.png)
 
 >_**NOTE: If you can't run it as administrator, start `cmd.exe` as Administrator, then change directory to the Git clone, and run it from cmd.exe.**_
 
-Open `momentum.sln`, go start the pot of coffee, come back a minute later, and click build, then go finish the pot of coffee and pour yourself some.
+Open `momentum.sln`, go start the pot of coffee, come back a minute later, and click Build...  
 
-Click *Debug*. 
+![Build menu](https://i.imgur.com/ZaAXcQe.png)
+
+...then go finish the pot of coffee and pour yourself some.
+
+Click *Debug*.  
+
+![Debug menu](https://i.imgur.com/zg77UBb.png)
+
 >***You can launch with no debugger attached by pressing `CTRL+F5` instead, but if a crash occurs no useful information can be gathered.***
 
 >***NOTE: If you're a student, you can get [Resharper C++ from JetBrains](https://www.jetbrains.com/resharper-cpp/) and have a lot of development headaches remedied.***
