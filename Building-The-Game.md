@@ -22,10 +22,13 @@ Go to the [***main page***](https://github.com/momentum-mod/game) and click ***C
 
 ![](https://i.imgur.com/9lfscoe.png)
 
-You should have cloned `master`, switch to the latest branch from the top:  
+You should have cloned `master`, switch to the latest branch from the top (yours will look different):  
 
 ![](https://i.imgur.com/TpTM1yM.png)
  
+Pick the appropriate branch name from the bottom section, it will begin with `origin/`,  
+e.g. `mapping_wip` on the website corresponds to `origin/mapping_wip` in Desktop.
+
 > ***Try looking in the game's [branches](https://github.com/momentum-mod/game/branches), whichever had an update most recently is likely the latest and greatest -- consider asking in the Discord though!***  
 
 ---
