@@ -7,7 +7,7 @@ Key requests are not available at this time.***
 ---
 
 # Table of Contents
-[Cloning](#cloning)
+[Cloning](#cloning)  
 [Windows](#windows)  
 [Linux](#linux)  
 [Mac](#mac-osx)  
@@ -16,11 +16,17 @@ Key requests are not available at this time.***
 
 # Cloning
 
-Download [GitHub Desktop](https://desktop.github.com/)
+Download [***GitHub Desktop***](https://desktop.github.com/), it will require a bit of setup, and may require an account.
 
-Go to the [main page](https://github.com/momentum-mod/game) and click here:  
+Go to the [***main page***](https://github.com/momentum-mod/game) and click ***Clone or Download > Open in Desktop***:  
 
 ![](https://i.imgur.com/9lfscoe.png)
+
+You should have cloned `master`, switch to the latest branch from the top:  
+
+![](https://i.imgur.com/TpTM1yM.png)
+ 
+> ***Try looking in the game's [branches](https://github.com/momentum-mod/game/branches), whichever had an update most recently is likely the latest and greatest -- consider asking in the Discord though!***  
 
 ---
 
