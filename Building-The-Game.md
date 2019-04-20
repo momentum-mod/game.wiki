@@ -7,9 +7,20 @@ Key requests are not available at this time.***
 ---
 
 # Table of Contents
+[Cloning](#cloning)
 [Windows](#windows)  
 [Linux](#linux)  
 [Mac](#mac-osx)  
+
+---
+
+# Cloning
+
+Download [GitHub Desktop](https://desktop.github.com/)
+
+Go to the [main page](https://github.com/momentum-mod/game) and click here:  
+
+![](https://i.imgur.com/9lfscoe.png)
 
 ---
 
