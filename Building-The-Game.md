@@ -1,8 +1,7 @@
 ## Important Note:
 
 >***You'll need Momentum activated on your Steam account in order to be able to test features!  
-~~You may ask one of the developers for a key.~~  
-Key requests are not available at this time.***
+Please reach out to Gocnak explaining why you'd like a key.***
 
 ---
 
@@ -80,17 +79,20 @@ Click *Debug*.
 
 # Linux
 
+Install the following dependencies:
+```
+sudo apt-get install build-essential gcc-multilib g++-multilib
+```
+
+Git clone this repository: https://github.com/ValveSoftware/steam-runtime
+
+Go into its directory and run `./setup-chroot.sh --i386`.
+
 Download Momentum Mod on Steam **(see the important note above).**
 
 Clone this repository wherever you'd like.
 
->***For the latest code, make sure to `git checkout develop`!***
-
-Follow the [***steps defined on the Valve Dev Wiki***](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Source_SDK_2013_on_Linux) to get your environment set up.
-
->***NOTE: You'll probably get some error about `min` or `max` being not defined, in which case, follow [this fix](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Issues_with_.22min.22_or_.22max.22_from_Steam_Runtime_when_Compiling_on_Linux).***
-
->***NOTE NOTE: If you get another error about "x86_64-unknown-linux-gnu-ar" not existing, try re-running the setup for the valve runtime and have it install all platforms; **both `i386` and `amd64`**!***
+>***For the latest stable development code, make sure to `git checkout develop`!***
 
 Create an extra folder somewhere called `MomentumDev`, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder.  
 So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
@@ -102,7 +104,7 @@ Symlink the `mp/game/momentum/` folder from your git clone over to this `Momentu
 To compile the game, run the following commands in the `mp/src/` directory of your clone:
 ```
 ./creategameprojects  
-sudo make -f games.mak
+sudo schroot --chroot steamrt_scout_i386 -- make -f games.mak
 ```
 
 Make sure Steam is open, and you should be able to run `./hl2.sh -game momentum` in the `MomentumDev` folder to launch the game.
