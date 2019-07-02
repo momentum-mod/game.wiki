@@ -86,7 +86,7 @@ sudo apt-get install build-essential gcc-multilib g++-multilib
 
 Git clone this repository: https://github.com/ValveSoftware/steam-runtime
 
-Go into its directory and run `./setup-chroot.sh --i386`.
+Go into its directory and run `./setup_chroot.sh --i386`.
 
 Download Momentum Mod on Steam **(see the important note above).**
 
