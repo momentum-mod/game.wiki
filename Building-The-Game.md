@@ -118,12 +118,12 @@ If we ever convert the project to CMake, this unfortunate note will go away, but
 
 macOS is kind of terrible for developers who aren't making iOS apps.
 
-Install macOS 10.14 or higher.
-Install Xcode 9.4.1 or older (newer versions won't work as 32bit support is dropped in Xcode 10).
-Install command-line tools bundled with Xcode.
-Run ./creategameprojects
-Build "all".
-Set up symbolic links as described in the Linux section.
+- Install macOS 10.14 or higher.
+- Install Xcode 9.4.1 or older (newer versions won't work as 32bit support is dropped in Xcode 10).
+- Install command-line tools bundled with Xcode.
+- Run `./creategameprojects`
+- Build the target "all"
+- Set up symbolic links as described in the Linux section.
 
 The game should no be startle via the following command. 
 
