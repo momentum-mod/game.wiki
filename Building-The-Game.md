@@ -9,7 +9,7 @@ Please reach out to Gocnak explaining why you'd like a key.***
 [Cloning](#cloning)  
 [Windows](#windows)  
 [Linux](#linux)  
-[Mac](#mac-osx)  
+[Mac](#macos)  
 
 ---
 
@@ -114,13 +114,17 @@ If we ever convert the project to CMake, this unfortunate note will go away, but
 
 ---
 
-# Mac OSX
+# macOS
 
-OSX is kind of terrible for developers who aren't making iOS apps.
+macOS is kind of terrible for developers who aren't making iOS apps.
 
-Install MacOS `10.12` Sierra or `10.11` El Capitan.  
-Install Xcode `8.3.3` or older (newer versions could work but they're untested).  
-Install command-line tools (`lldb`, `llvm`).  
-Run `./creategameprojects`  
-Build "all".  
-Set up symbolic links as described in the Linux section.  
+Install macOS 10.14 or higher.
+Install Xcode 9.4.1 or older (newer versions won't work as 32bit support is dropped in Xcode 10).
+Install command-line tools bundled with Xcode.
+Run ./creategameprojects
+Build "all".
+Set up symbolic links as described in the Linux section.
+
+The game should no be startle via the following comment. 
+`./hl2.sh -game momentum -console +developer 2` 
+ 
