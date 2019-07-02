@@ -126,5 +126,6 @@ Build "all".
 Set up symbolic links as described in the Linux section.
 
 The game should no be startle via the following command. 
+
 ```./hl2.sh -game momentum -console +developer 2```
  
