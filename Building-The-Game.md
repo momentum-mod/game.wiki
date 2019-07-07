@@ -36,17 +36,16 @@ e.g. `mapping_wip` on the website corresponds to `origin/mapping_wip` in Desktop
 
 Download Momentum Mod on Steam **(see the important note above).**
 
-Download Visual Studio **2013**. You may download [***here***](http://go.microsoft.com/fwlink/?LinkId=517284) if you don't have it.
+Download Visual Studio 2019. You may download [***here***](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16) if you don't already have it.
 
->***NOTE: The game REQUIRES VS 2013! You may use 2017, but you'll need 2013 installed for its toolset.***  
->***If in doubt, just install 2013 from the above link.***
+Follow [this step on the Valve Dev Wiki](https://developer.valvesoftware.com/wiki/Source_SDK_2013#Unable_to_find_RegKey_for_.vcproj_files_in_solutions_.28Windows.29) to add a missing registry key to your computer.
 
-Get a Git client like [***GitHub Desktop***](https://desktop.github.com/) or [***SourceTree***](https://www.sourcetreeapp.com/) and then clone this repository.
+Get a Git client like [***GitHub Desktop***](https://desktop.github.com/) and then clone this repository.
 
 >***For the latest code, make sure to `git checkout develop` for the develop branch!***
 
 Create an extra folder somewhere called `MomentumDev`, and copy all of the files from your Steam's `steamapps/common/Momentum Mod` directory into this folder.  
-So for example, to get at the game's binaries, it should look like `MomentumDev/momentum/bin`. 
+So for example, to get at client.dll, it should look like `MomentumDev/momentum/bin/client.dll`. 
 
 Then delete the `momentum` folder inside of `MomentumDev`.
 
