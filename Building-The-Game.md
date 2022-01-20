@@ -1,2 +1,2 @@
 ### This guide has been moved to:
-### [https://docs.momentum-mod.org/guide/building-the-game/](https://docs.momentum-mod.org/guide/building-the-game/)
+### https://github.com/momentum-mod/game/blob/develop/docs/build-guide.md
